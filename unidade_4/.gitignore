@@ -60,3 +60,10 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+# Configurações locais do Unity / editor
+/[Uu]ser[Ss]ettings/
+/.utmp/
+/.plastic/
+ignore.conf
+.vscode/
+*.slnx
